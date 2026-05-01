@@ -1,4 +1,4 @@
- import { test, expect } from '../fixtures/base';
+import { test, expect } from '../fixtures/base';
 import { USERS, INVALID_USERS } from '../test-data/users';
 
 test.describe('@smoke Login', () => {

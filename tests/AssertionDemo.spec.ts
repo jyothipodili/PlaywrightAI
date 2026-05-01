@@ -16,6 +16,5 @@ test.describe('Assertion Demo', () => {
     await expect(loginButton).toHaveText('Login');
     // Assert login button has correct attribute
     await expect(loginButton).toHaveAttribute('data-test', 'login-button');
-  }
-
-);});
+  });
+});
