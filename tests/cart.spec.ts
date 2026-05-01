@@ -1,6 +1,6 @@
 import { loggedInTest as test, expect } from '../fixtures/base';
 
-test.describe.only('Shopping Cart', () => {
+test.describe('Shopping Cart', () => {
   test.describe.configure({ mode: 'parallel', retries: 1 });
   test.beforeEach(async ({ inventoryPage }) => {
     await inventoryPage.addItemToCartByName('Sauce Labs Backpack');
